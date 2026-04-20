@@ -1,0 +1,8 @@
+cache/
+out/
+broadcast/
+.env
+lib/
+node_modules/
+.omc/
+.DS_Store
